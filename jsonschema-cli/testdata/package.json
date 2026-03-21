@@ -1,0 +1,29 @@
+{
+  "name": "example-package",
+  "version": "1.0.0",
+  "description": "An example package.json file",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "webpack": "^5.82.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/example-package.git"
+  },
+  "keywords": [
+    "example",
+    "demo"
+  ],
+  "author": "Jane Doe <jane.doe@example.com>",
+  "license": "MIT"
+}

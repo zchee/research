@@ -1,0 +1,65 @@
+{
+  "status": "success",
+  "data": {
+    "totalCount": 150,
+    "page": 1,
+    "pageSize": 2,
+    "results": [
+      {
+        "id": "123e4567-e89b-12d3-a456-426614174000",
+        "type": "order",
+        "attributes": {
+          "createdAt": "2023-10-25T14:32:00Z",
+          "updatedAt": "2023-10-25T15:00:00Z",
+          "status": "shipped",
+          "totalAmount": {
+            "currency": "USD",
+            "value": 149.99
+          },
+          "items": [
+            {
+              "productId": "prod_1",
+              "quantity": 2,
+              "unitPrice": 49.99
+            },
+            {
+              "productId": "prod_2",
+              "quantity": 1,
+              "unitPrice": 50.01
+            }
+          ]
+        },
+        "links": {
+          "self": "https://api.example.com/v1/orders/123e4567-e89b-12d3-a456-426614174000"
+        }
+      },
+      {
+        "id": "123e4567-e89b-12d3-a456-426614174001",
+        "type": "order",
+        "attributes": {
+          "createdAt": "2023-10-24T10:15:00Z",
+          "updatedAt": "2023-10-24T10:15:00Z",
+          "status": "processing",
+          "totalAmount": {
+            "currency": "EUR",
+            "value": 89.50
+          },
+          "items": [
+            {
+              "productId": "prod_3",
+              "quantity": 1,
+              "unitPrice": 89.50
+            }
+          ]
+        },
+        "links": {
+          "self": "https://api.example.com/v1/orders/123e4567-e89b-12d3-a456-426614174001"
+        }
+      }
+    ]
+  },
+  "meta": {
+    "requestId": "req_8af73d91b",
+    "server": "us-east-1a"
+  }
+}

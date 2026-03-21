@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "username": "johndoe",
+    "email": "johndoe@example.com",
+    "isActive": true,
+    "roles": ["admin", "user"],
+    "profile": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "age": 35,
+      "address": {
+        "street": "123 Main St",
+        "city": "Anytown",
+        "state": "CA",
+        "zipCode": "12345",
+        "country": "USA"
+      }
+    },
+    "lastLogin": "2023-10-26T08:00:00Z"
+  },
+  {
+    "id": 2,
+    "username": "janedoe",
+    "email": "janedoe@example.com",
+    "isActive": false,
+    "roles": ["user"],
+    "profile": {
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "age": 28,
+      "address": null
+    },
+    "lastLogin": null
+  },
+  {
+    "id": 3,
+    "username": "bobsponge",
+    "email": "bob@example.com",
+    "isActive": true,
+    "roles": ["moderator", "user"],
+    "profile": {
+      "firstName": "Bob",
+      "lastName": "Sponge",
+      "age": null,
+      "address": {
+        "street": "456 Ocean Ave",
+        "city": "Bikini Bottom",
+        "state": "HI",
+        "zipCode": "98765",
+        "country": "USA"
+      }
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true
+    }
+  }
+]
