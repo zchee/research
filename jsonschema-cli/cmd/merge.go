@@ -8,6 +8,7 @@ import (
 	"github.com/go-json-experiment/json/jsontext"
 	"github.com/google/jsonschema-go/jsonschema"
 	"github.com/spf13/cobra"
+
 	"github.com/zchee/research/jsonschema-cli/infer"
 )
 

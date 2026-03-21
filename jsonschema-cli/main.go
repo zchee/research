@@ -3,7 +3,9 @@
 
 package main
 
-import "github.com/zchee/research/jsonschema-cli/cmd"
+import (
+	"github.com/zchee/research/jsonschema-cli/cmd"
+)
 
 func main() {
 	cmd.Execute()
